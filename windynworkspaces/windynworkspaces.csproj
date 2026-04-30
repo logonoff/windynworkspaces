@@ -27,7 +27,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Slions.VirtualDesktop" Version="6.6.0" />
+    <PackageReference Include="Slions.VirtualDesktop" Version="6.9.2" />
   </ItemGroup>
 
   <ItemGroup>
